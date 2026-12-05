@@ -26,7 +26,6 @@ jobs:
             if curl -fsS --retry 3 --max-time 60 -o new.json "$u"; then got=1; break; fi
           done
           [ -n "$got" ] || { echo "not reachable"; exit 0; }
-          # Only a whole, signed manifest; the apps check the signature.
           jq -e '.signed and .sig and .latest_version' new.json > /dev/null || { echo "incomplete"; exit 1; }
           if cmp -s new.json update.json; then rm -f new.json; echo "unchanged"; exit 0; fi
           mv new.json update.json
