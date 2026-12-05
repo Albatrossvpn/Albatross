@@ -2,67 +2,67 @@
   "download_url": "https://albatrossvpn.online/#download",
   "files": {
     "android-arm64-v8a": {
-      "sha256": "884bc9870b214ae824893db1db54eb98cb4bfb276e538e6f75a9c88be2d14620",
+      "sha256": "1ca5cf0798d6c2e9128b425b735ea6d2a9ebc79152eae918c8f089e9bf34b95e",
       "urls": [
-        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.0.2/Albatross-2.0.2-android.apk",
-        "https://albatrossvpn.online/download/Albatross-2.0.2-android.apk",
-        "https://accounts.albatrossvpn.online/dl/v2.0.2/Albatross-2.0.2-android.apk"
+        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.1.0/Albatross-2.1.0-android.apk",
+        "https://albatrossvpn.online/download/Albatross-2.1.0-android.apk",
+        "https://accounts.albatrossvpn.online/dl/v2.1.0/Albatross-2.1.0-android.apk"
       ]
     },
     "android-armeabi-v7a": {
-      "sha256": "363f6dc0985c8291efaca3893344f158854bb41cf8cb48333a858b1eca39a95d",
+      "sha256": "4f8711e9a86c7bcdc85e0c2f3ac882225793a33c27f4b0064930ffbfa1e062d1",
       "urls": [
-        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.0.2/Albatross-2.0.2-android-armv7.apk",
-        "https://albatrossvpn.online/download/Albatross-2.0.2-android-armv7.apk",
-        "https://accounts.albatrossvpn.online/dl/v2.0.2/Albatross-2.0.2-android-armv7.apk"
+        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.1.0/Albatross-2.1.0-android-armv7.apk",
+        "https://albatrossvpn.online/download/Albatross-2.1.0-android-armv7.apk",
+        "https://accounts.albatrossvpn.online/dl/v2.1.0/Albatross-2.1.0-android-armv7.apk"
       ]
     },
     "linux-arm64": {
-      "sha256": "4f055e6f306b378c8f06333cc497f7abdb222dea45ecb66000771dc255d3e844",
+      "sha256": "3fdcb0946888de3c876388b51540e0c2b7b3bb5f016272d5e8c949c4c43d0deb",
       "urls": [
-        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.0.2/Albatross-2.0.2-linux-arm64.tar.gz",
-        "https://albatrossvpn.online/download/Albatross-2.0.2-linux-arm64.tar.gz",
-        "https://accounts.albatrossvpn.online/dl/v2.0.2/Albatross-2.0.2-linux-arm64.tar.gz"
+        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.1.0/Albatross-2.1.0-linux-arm64.tar.gz",
+        "https://albatrossvpn.online/download/Albatross-2.1.0-linux-arm64.tar.gz",
+        "https://accounts.albatrossvpn.online/dl/v2.1.0/Albatross-2.1.0-linux-arm64.tar.gz"
       ]
     },
     "linux-x86_64": {
-      "sha256": "157378fef4359569e4ef1f80cc57c6fe5e3d63141c34d404af7b964a7bbf5981",
+      "sha256": "40f076058897bde3215164172d626db57e577e6a957256e0f0807fc56f684c91",
       "urls": [
-        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.0.2/Albatross-2.0.2-linux-x86_64.tar.gz",
-        "https://albatrossvpn.online/download/Albatross-2.0.2-linux-x86_64.tar.gz",
-        "https://accounts.albatrossvpn.online/dl/v2.0.2/Albatross-2.0.2-linux-x86_64.tar.gz"
+        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.1.0/Albatross-2.1.0-linux-x86_64.tar.gz",
+        "https://albatrossvpn.online/download/Albatross-2.1.0-linux-x86_64.tar.gz",
+        "https://accounts.albatrossvpn.online/dl/v2.1.0/Albatross-2.1.0-linux-x86_64.tar.gz"
       ]
     },
     "macos-arm64": {
-      "sha256": "41cb32fe0fff9f7a0d62e13503ed180cfcbf6f2461624fab8a90c682e58aafbb",
+      "sha256": "06ae40334c84696f1a4e72e161219acfb0c9e53c0f18cd67bf2bc1b20ff1f2b9",
       "urls": [
-        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.0.2/Albatross-2.0.2-macos-arm64.zip",
-        "https://albatrossvpn.online/download/Albatross-2.0.2-macos-arm64.zip",
-        "https://accounts.albatrossvpn.online/dl/v2.0.2/Albatross-2.0.2-macos-arm64.zip"
+        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.1.0/Albatross-2.1.0-macos-arm64.zip",
+        "https://albatrossvpn.online/download/Albatross-2.1.0-macos-arm64.zip",
+        "https://accounts.albatrossvpn.online/dl/v2.1.0/Albatross-2.1.0-macos-arm64.zip"
       ]
     },
     "macos-x86_64": {
-      "sha256": "ecb6f6df8e03106ee46b4ba4d1c580888fb4c43ba7e380aa6964f259ff8ebab4",
+      "sha256": "0a180ef95cf4614f1bb10e955fb695bbceeccc0395e635c7d63d44991a820390",
       "urls": [
-        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.0.2/Albatross-2.0.2-macos-x86_64.zip",
-        "https://albatrossvpn.online/download/Albatross-2.0.2-macos-x86_64.zip",
-        "https://accounts.albatrossvpn.online/dl/v2.0.2/Albatross-2.0.2-macos-x86_64.zip"
+        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.1.0/Albatross-2.1.0-macos-x86_64.zip",
+        "https://albatrossvpn.online/download/Albatross-2.1.0-macos-x86_64.zip",
+        "https://accounts.albatrossvpn.online/dl/v2.1.0/Albatross-2.1.0-macos-x86_64.zip"
       ]
     },
     "windows": {
-      "sha256": "6ceac6a0b555b1859ba2189ccbf1bad215e02501eb7bb8229703f052c4dea13a",
+      "sha256": "f98d87dd6f70e6771684fb55638ecc233e076f4616ce298fd3499adc7ed131a5",
       "urls": [
-        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.0.2/Albatross-Setup-2.0.2.exe",
-        "https://albatrossvpn.online/download/Albatross-Setup-2.0.2.exe",
-        "https://accounts.albatrossvpn.online/dl/v2.0.2/Albatross-Setup-2.0.2.exe"
+        "https://github.com/Albatrossvpn/alba-data/releases/download/v2.1.0/Albatross-Setup-2.1.0.exe",
+        "https://albatrossvpn.online/download/Albatross-Setup-2.1.0.exe",
+        "https://accounts.albatrossvpn.online/dl/v2.1.0/Albatross-Setup-2.1.0.exe"
       ]
     }
   },
-  "latest_version": "2.0.2",
-  "message": "Version 2.0.2: built-in ways rebuilt for Iran, daily Iranian apps list, and a Private DNS warning.",
+  "latest_version": "2.1.0",
+  "message": "Albatross 2.1.0: Russia and China join Iran as regions whose own apps and sites open outside the VPN, picked by your network. Apps you keep outside the VPN can no longer slip into its tunnel. Steadier connections: fixes for failed connects, a false allowed-sites-only warning, servers lost after a failed check, and slow secure DNS.",
   "min_version": "2.0.0",
   "require": "2.0.0",
-  "sig": "yP5DZ+yaCgIP4Bn1pykK7dueDt15A7IWsRZpxNj/vcAgu4eU2R+EUKIzfpFTNcuLjlHb5aeXLCs3lvbHVyOsAw==",
-  "sig2": "F8Ok7Lw9uBigb/zwEa8zF8YVqH1J7YV0fRDadAkI1fDaGFZoTXsbQTzWUHMTFyv3YNn+z56Jpj/QZBFCSJhJDQ==",
-  "signed": "eyJkb3dubG9hZF91cmwiOiJodHRwczovL2FsYmF0cm9zc3Zwbi5vbmxpbmUvI2Rvd25sb2FkIiwiZmlsZXMiOnsiYW5kcm9pZC1hcm02NC12OGEiOnsic2hhMjU2IjoiODg0YmM5ODcwYjIxNGFlODI0ODkzZGIxZGI1NGViOThjYjRiZmIyNzZlNTM4ZTZmNzVhOWM4OGJlMmQxNDYyMCIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMC4yL0FsYmF0cm9zcy0yLjAuMi1hbmRyb2lkLmFwayIsImh0dHBzOi8vYWxiYXRyb3NzdnBuLm9ubGluZS9kb3dubG9hZC9BbGJhdHJvc3MtMi4wLjItYW5kcm9pZC5hcGsiLCJodHRwczovL2FjY291bnRzLmFsYmF0cm9zc3Zwbi5vbmxpbmUvZGwvdjIuMC4yL0FsYmF0cm9zcy0yLjAuMi1hbmRyb2lkLmFwayJdfSwiYW5kcm9pZC1hcm1lYWJpLXY3YSI6eyJzaGEyNTYiOiIzNjNmNmRjMDk4NWM4MjkxZWZhY2EzODkzMzQ0ZjE1ODg1NGJiNDFjZjhjYjQ4MzMzYTg1OGIxZWNhMzlhOTVkIiwidXJscyI6WyJodHRwczovL2dpdGh1Yi5jb20vQWxiYXRyb3NzdnBuL2FsYmEtZGF0YS9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjIvQWxiYXRyb3NzLTIuMC4yLWFuZHJvaWQtYXJtdjcuYXBrIiwiaHR0cHM6Ly9hbGJhdHJvc3N2cG4ub25saW5lL2Rvd25sb2FkL0FsYmF0cm9zcy0yLjAuMi1hbmRyb2lkLWFybXY3LmFwayIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4wLjIvQWxiYXRyb3NzLTIuMC4yLWFuZHJvaWQtYXJtdjcuYXBrIl19LCJsaW51eC1hcm02NCI6eyJzaGEyNTYiOiI0ZjA1NWU2ZjMwNmIzNzhjOGYwNjMzM2NjNDk3ZjdhYmRiMjIyZGVhNDVlY2I2NjAwMDc3MWRjMjU1ZDNlODQ0IiwidXJscyI6WyJodHRwczovL2dpdGh1Yi5jb20vQWxiYXRyb3NzdnBuL2FsYmEtZGF0YS9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjIvQWxiYXRyb3NzLTIuMC4yLWxpbnV4LWFybTY0LnRhci5neiIsImh0dHBzOi8vYWxiYXRyb3NzdnBuLm9ubGluZS9kb3dubG9hZC9BbGJhdHJvc3MtMi4wLjItbGludXgtYXJtNjQudGFyLmd6IiwiaHR0cHM6Ly9hY2NvdW50cy5hbGJhdHJvc3N2cG4ub25saW5lL2RsL3YyLjAuMi9BbGJhdHJvc3MtMi4wLjItbGludXgtYXJtNjQudGFyLmd6Il19LCJsaW51eC14ODZfNjQiOnsic2hhMjU2IjoiMTU3Mzc4ZmVmNDM1OTU2OWU0ZWYxZjgwY2M1N2M2ZmU1ZTNkNjMxNDFjMzRkNDA0YWY3Yjk2NGE3YmJmNTk4MSIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMC4yL0FsYmF0cm9zcy0yLjAuMi1saW51eC14ODZfNjQudGFyLmd6IiwiaHR0cHM6Ly9hbGJhdHJvc3N2cG4ub25saW5lL2Rvd25sb2FkL0FsYmF0cm9zcy0yLjAuMi1saW51eC14ODZfNjQudGFyLmd6IiwiaHR0cHM6Ly9hY2NvdW50cy5hbGJhdHJvc3N2cG4ub25saW5lL2RsL3YyLjAuMi9BbGJhdHJvc3MtMi4wLjItbGludXgteDg2XzY0LnRhci5neiJdfSwibWFjb3MtYXJtNjQiOnsic2hhMjU2IjoiNDFjYjMyZmUwZmZmOWY3YTBkNjJlMTM1MDNlZDE4MGNmY2JmNmYyNDYxNjI0ZmFiOGE5MGM2ODJlNThhYWZiYiIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMC4yL0FsYmF0cm9zcy0yLjAuMi1tYWNvcy1hcm02NC56aXAiLCJodHRwczovL2FsYmF0cm9zc3Zwbi5vbmxpbmUvZG93bmxvYWQvQWxiYXRyb3NzLTIuMC4yLW1hY29zLWFybTY0LnppcCIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4wLjIvQWxiYXRyb3NzLTIuMC4yLW1hY29zLWFybTY0LnppcCJdfSwibWFjb3MteDg2XzY0Ijp7InNoYTI1NiI6ImVjYjZmNmRmOGUwMzEwNmVlNDZiNGJhNGQxYzU4MDg4OGZiNGM0M2JhN2UzODBhYTY5NjRmMjU5ZmY4ZWJhYjQiLCJ1cmxzIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9BbGJhdHJvc3N2cG4vYWxiYS1kYXRhL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjAuMi9BbGJhdHJvc3MtMi4wLjItbWFjb3MteDg2XzY0LnppcCIsImh0dHBzOi8vYWxiYXRyb3NzdnBuLm9ubGluZS9kb3dubG9hZC9BbGJhdHJvc3MtMi4wLjItbWFjb3MteDg2XzY0LnppcCIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4wLjIvQWxiYXRyb3NzLTIuMC4yLW1hY29zLXg4Nl82NC56aXAiXX0sIndpbmRvd3MiOnsic2hhMjU2IjoiNmNlYWM2YTBiNTU1YjE4NTliYTIxODljY2JmMWJhZDIxNWUwMjUwMWViN2JiODIyOTcwM2YwNTJjNGRlYTEzYSIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMC4yL0FsYmF0cm9zcy1TZXR1cC0yLjAuMi5leGUiLCJodHRwczovL2FsYmF0cm9zc3Zwbi5vbmxpbmUvZG93bmxvYWQvQWxiYXRyb3NzLVNldHVwLTIuMC4yLmV4ZSIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4wLjIvQWxiYXRyb3NzLVNldHVwLTIuMC4yLmV4ZSJdfX0sImxhdGVzdF92ZXJzaW9uIjoiMi4wLjIiLCJtZXNzYWdlIjoiVmVyc2lvbiAyLjAuMjogYnVpbHQtaW4gd2F5cyByZWJ1aWx0IGZvciBJcmFuLCBkYWlseSBJcmFuaWFuIGFwcHMgbGlzdCwgYW5kIGEgUHJpdmF0ZSBETlMgd2FybmluZy4iLCJtaW5fdmVyc2lvbiI6IjIuMC4wIiwicmVxdWlyZSI6IjIuMC4wIn0="
+  "sig": "CvitRKc409+SOtRQALmjpTWDuTquhw1685tUorzBXej1STZG6EU5hvrZorYMuv+ZnwDz/8XgeIga0zhBHU5xAQ==",
+  "sig2": "bqLOhClwI97eIiKVfNtxM/Q5nfq/piIFkg5o82XBz78N9uJTuaM4r9sw8iM98EI1X1BR/tf8yTW34rZeCzDQAQ==",
+  "signed": "eyJkb3dubG9hZF91cmwiOiJodHRwczovL2FsYmF0cm9zc3Zwbi5vbmxpbmUvI2Rvd25sb2FkIiwiZmlsZXMiOnsiYW5kcm9pZC1hcm02NC12OGEiOnsic2hhMjU2IjoiMWNhNWNmMDc5OGQ2YzJlOTEyOGI0MjViNzM1ZWE2ZDJhOWViYzc5MTUyZWFlOTE4YzhmMDg5ZTliZjM0Yjk1ZSIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS4wL0FsYmF0cm9zcy0yLjEuMC1hbmRyb2lkLmFwayIsImh0dHBzOi8vYWxiYXRyb3NzdnBuLm9ubGluZS9kb3dubG9hZC9BbGJhdHJvc3MtMi4xLjAtYW5kcm9pZC5hcGsiLCJodHRwczovL2FjY291bnRzLmFsYmF0cm9zc3Zwbi5vbmxpbmUvZGwvdjIuMS4wL0FsYmF0cm9zcy0yLjEuMC1hbmRyb2lkLmFwayJdfSwiYW5kcm9pZC1hcm1lYWJpLXY3YSI6eyJzaGEyNTYiOiI0Zjg3MTFlOWE4NmM3YmNkYzg1ZTBjMmYzYWM4ODIyMjU3OTNhMzNjMjdmNGIwMDY0OTMwZmZiZmExZTA2MmQxIiwidXJscyI6WyJodHRwczovL2dpdGh1Yi5jb20vQWxiYXRyb3NzdnBuL2FsYmEtZGF0YS9yZWxlYXNlcy9kb3dubG9hZC92Mi4xLjAvQWxiYXRyb3NzLTIuMS4wLWFuZHJvaWQtYXJtdjcuYXBrIiwiaHR0cHM6Ly9hbGJhdHJvc3N2cG4ub25saW5lL2Rvd25sb2FkL0FsYmF0cm9zcy0yLjEuMC1hbmRyb2lkLWFybXY3LmFwayIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4xLjAvQWxiYXRyb3NzLTIuMS4wLWFuZHJvaWQtYXJtdjcuYXBrIl19LCJsaW51eC1hcm02NCI6eyJzaGEyNTYiOiIzZmRjYjA5NDY4ODhkZTNjODc2Mzg4YjUxNTQwZTBjMmI3YjNiYjVmMDE2MjcyZDVlOGM5NDljNGM0M2QwZGViIiwidXJscyI6WyJodHRwczovL2dpdGh1Yi5jb20vQWxiYXRyb3NzdnBuL2FsYmEtZGF0YS9yZWxlYXNlcy9kb3dubG9hZC92Mi4xLjAvQWxiYXRyb3NzLTIuMS4wLWxpbnV4LWFybTY0LnRhci5neiIsImh0dHBzOi8vYWxiYXRyb3NzdnBuLm9ubGluZS9kb3dubG9hZC9BbGJhdHJvc3MtMi4xLjAtbGludXgtYXJtNjQudGFyLmd6IiwiaHR0cHM6Ly9hY2NvdW50cy5hbGJhdHJvc3N2cG4ub25saW5lL2RsL3YyLjEuMC9BbGJhdHJvc3MtMi4xLjAtbGludXgtYXJtNjQudGFyLmd6Il19LCJsaW51eC14ODZfNjQiOnsic2hhMjU2IjoiNDBmMDc2MDU4ODk3YmRlMzIxNTE2NDE3MmQ2MjZkYjU3ZTU3N2U2YTk1NzI1NmUwZjA4MDdmYzU2ZjY4NGM5MSIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS4wL0FsYmF0cm9zcy0yLjEuMC1saW51eC14ODZfNjQudGFyLmd6IiwiaHR0cHM6Ly9hbGJhdHJvc3N2cG4ub25saW5lL2Rvd25sb2FkL0FsYmF0cm9zcy0yLjEuMC1saW51eC14ODZfNjQudGFyLmd6IiwiaHR0cHM6Ly9hY2NvdW50cy5hbGJhdHJvc3N2cG4ub25saW5lL2RsL3YyLjEuMC9BbGJhdHJvc3MtMi4xLjAtbGludXgteDg2XzY0LnRhci5neiJdfSwibWFjb3MtYXJtNjQiOnsic2hhMjU2IjoiMDZhZTQwMzM0Yzg0Njk2ZjFhNGU3MmUxNjEyMTlhY2ZiMGM5ZTUzYzBmMThjZDY3YmYyYmMxYjIwZmYxZjJiOSIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS4wL0FsYmF0cm9zcy0yLjEuMC1tYWNvcy1hcm02NC56aXAiLCJodHRwczovL2FsYmF0cm9zc3Zwbi5vbmxpbmUvZG93bmxvYWQvQWxiYXRyb3NzLTIuMS4wLW1hY29zLWFybTY0LnppcCIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4xLjAvQWxiYXRyb3NzLTIuMS4wLW1hY29zLWFybTY0LnppcCJdfSwibWFjb3MteDg2XzY0Ijp7InNoYTI1NiI6IjBhMTgwZWY5NWNmNDYxNGYxYmIxMGU5NTVmYjY5NWJiY2VlY2NjMDM5NWU2MzVjN2Q2M2Q0NDk5MWE4MjAzOTAiLCJ1cmxzIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9BbGJhdHJvc3N2cG4vYWxiYS1kYXRhL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjEuMC9BbGJhdHJvc3MtMi4xLjAtbWFjb3MteDg2XzY0LnppcCIsImh0dHBzOi8vYWxiYXRyb3NzdnBuLm9ubGluZS9kb3dubG9hZC9BbGJhdHJvc3MtMi4xLjAtbWFjb3MteDg2XzY0LnppcCIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4xLjAvQWxiYXRyb3NzLTIuMS4wLW1hY29zLXg4Nl82NC56aXAiXX0sIndpbmRvd3MiOnsic2hhMjU2IjoiZjk4ZDg3ZGQ2ZjcwZTY3NzE2ODRmYjU1NjM4ZWNjMjMzZTA3NmY0NjE2Y2UyOThmZDM0OTlhZGM3ZWQxMzFhNSIsInVybHMiOlsiaHR0cHM6Ly9naXRodWIuY29tL0FsYmF0cm9zc3Zwbi9hbGJhLWRhdGEvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS4wL0FsYmF0cm9zcy1TZXR1cC0yLjEuMC5leGUiLCJodHRwczovL2FsYmF0cm9zc3Zwbi5vbmxpbmUvZG93bmxvYWQvQWxiYXRyb3NzLVNldHVwLTIuMS4wLmV4ZSIsImh0dHBzOi8vYWNjb3VudHMuYWxiYXRyb3NzdnBuLm9ubGluZS9kbC92Mi4xLjAvQWxiYXRyb3NzLVNldHVwLTIuMS4wLmV4ZSJdfX0sImxhdGVzdF92ZXJzaW9uIjoiMi4xLjAiLCJtZXNzYWdlIjoiQWxiYXRyb3NzIDIuMS4wOiBSdXNzaWEgYW5kIENoaW5hIGpvaW4gSXJhbiBhcyByZWdpb25zIHdob3NlIG93biBhcHBzIGFuZCBzaXRlcyBvcGVuIG91dHNpZGUgdGhlIFZQTiwgcGlja2VkIGJ5IHlvdXIgbmV0d29yay4gQXBwcyB5b3Uga2VlcCBvdXRzaWRlIHRoZSBWUE4gY2FuIG5vIGxvbmdlciBzbGlwIGludG8gaXRzIHR1bm5lbC4gU3RlYWRpZXIgY29ubmVjdGlvbnM6IGZpeGVzIGZvciBmYWlsZWQgY29ubmVjdHMsIGEgZmFsc2UgYWxsb3dlZC1zaXRlcy1vbmx5IHdhcm5pbmcsIHNlcnZlcnMgbG9zdCBhZnRlciBhIGZhaWxlZCBjaGVjaywgYW5kIHNsb3cgc2VjdXJlIEROUy4iLCJtaW5fdmVyc2lvbiI6IjIuMC4wIiwicmVxdWlyZSI6IjIuMC4wIn0="
 }
